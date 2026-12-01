@@ -183,8 +183,8 @@
   },
   "health": {
     "BookMyShow / Avengers: Doomsday": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "page is not this film",
       "warned": false
     },
     "BookMyShow / Dune: Part Three": {
@@ -228,7 +228,7 @@
       "warned": false
     }
   },
-  "last_heartbeat": "2026-11-30 21",
+  "last_heartbeat": "2026-12-01 09",
   "sources": [
     "district",
     "bms",
