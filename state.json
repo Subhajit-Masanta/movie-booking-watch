@@ -64,6 +64,7 @@
     "doomsday:news:626eed7d1d4f": "2026-11-16 15:06",
     "doomsday:news:64aa644f97a3": "2026-12-03 17:07",
     "doomsday:news:654d6cc74b2d": "2026-11-20 19:12",
+    "doomsday:news:65cee11f1de5": "2026-12-03 17:48",
     "doomsday:news:673b0c2db904": "2026-11-19 14:22",
     "doomsday:news:694da9bd4884": "2026-11-17 16:27",
     "doomsday:news:699e967ab795": "2026-12-03 16:37",
@@ -239,7 +240,7 @@
     },
     "Reddit / r/IMAXIndia": {
       "fails": 6,
-      "status": "RuntimeError: HTTP 404",
+      "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Marvel India": {
