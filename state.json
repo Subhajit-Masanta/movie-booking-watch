@@ -248,7 +248,7 @@
     },
     "Reddit / r/IMAXIndia": {
       "fails": 6,
-      "status": "RuntimeError: HTTP 404",
+      "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Marvel India": {
