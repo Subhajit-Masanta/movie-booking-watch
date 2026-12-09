@@ -303,12 +303,12 @@
       "warned": false
     },
     "District / Avengers: Doomsday": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "District / Dune: Part Three": {
-      "fails": 1,
+      "fails": 2,
       "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
@@ -324,7 +324,7 @@
     },
     "Reddit / r/IMAXIndia": {
       "fails": 6,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "YouTube / Marvel India": {
