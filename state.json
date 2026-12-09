@@ -303,13 +303,13 @@
       "warned": false
     },
     "District / Avengers: Doomsday": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "District / Dune: Part Three": {
-      "fails": 1,
-      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
@@ -338,7 +338,7 @@
       "warned": false
     }
   },
-  "last_heartbeat": "2026-12-09 18",
+  "last_heartbeat": "2026-12-09 21",
   "sources": [
     "district",
     "bms",
