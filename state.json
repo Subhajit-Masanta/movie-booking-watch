@@ -294,8 +294,8 @@
   },
   "health": {
     "BookMyShow / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "page is not this film",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "BookMyShow / Dune: Part Three": {
@@ -304,8 +304,8 @@
       "warned": false
     },
     "District / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "District / Dune: Part Three": {
