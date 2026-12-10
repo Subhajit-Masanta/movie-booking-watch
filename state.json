@@ -167,6 +167,7 @@
     "doomsday:news:a2c90a995328": "2026-11-22 15:27",
     "doomsday:news:a2e81bbb7012": "2026-12-04 12:27",
     "doomsday:news:a2f63150210f": "2026-12-08 08:42",
+    "doomsday:news:a51ae338c4d6": "2026-12-10 08:34",
     "doomsday:news:a57d5a167c2d": "2026-12-02 07:02",
     "doomsday:news:a5a167c520bf": "2026-12-02 14:57",
     "doomsday:news:a5a86c8935b9": "2026-12-09 11:22",
@@ -306,13 +307,13 @@
       "warned": false
     },
     "District / Avengers: Doomsday": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "District / Dune: Part Three": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
@@ -327,7 +328,7 @@
     },
     "Reddit / r/IMAXIndia": {
       "fails": 6,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "status": "ReadTimeout: HTTPSConnectionPool(host='script.googleusercontent.com', port=443): Read timed out. (read timeout=60)",
       "warned": false
     },
     "YouTube / Marvel India": {
