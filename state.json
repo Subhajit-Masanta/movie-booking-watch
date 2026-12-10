@@ -327,7 +327,7 @@
     },
     "Reddit / r/IMAXIndia": {
       "fails": 6,
-      "status": "ReadTimeout: HTTPSConnectionPool(host='script.google.com', port=443): Read timed out. (read timeout=60)",
+      "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Marvel India": {
