@@ -85,6 +85,7 @@
     "doomsday:news:45eb00aec156": "2026-12-05 13:57",
     "doomsday:news:46db2867d261": "2026-11-18 11:52",
     "doomsday:news:47929c26c007": "2026-12-07 12:47",
+    "doomsday:news:47b42c143a08": "2026-12-10 16:02",
     "doomsday:news:48845a7e9356": "2026-11-25 13:37",
     "doomsday:news:49c73e64e86c": "2026-11-18 11:12",
     "doomsday:news:49cdff54c2e9": "2026-11-25 12:02",
@@ -308,8 +309,8 @@
   },
   "health": {
     "BookMyShow / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "Blocked: HTTP 403 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "BookMyShow / Dune: Part Three": {
@@ -328,13 +329,13 @@
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Google News / Dune: Part Three": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Reddit / r/IMAXIndia": {
