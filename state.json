@@ -63,6 +63,7 @@
     "doomsday:news:2cb0090da33e": "2026-12-09 08:12",
     "doomsday:news:2cee7633f962": "2026-12-07 15:17",
     "doomsday:news:2eae27c4cc1c": "2026-11-18 11:42",
+    "doomsday:news:2f6ad1067c65": "2026-12-12 10:12",
     "doomsday:news:2fd34c1955fe": "2026-12-10 18:37",
     "doomsday:news:30368cd0264b": "2026-11-23 21:17",
     "doomsday:news:30825b716264": "2026-12-02 11:07",
@@ -365,12 +366,12 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 2,
+      "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 4,
+      "fails": 6,
       "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     }
