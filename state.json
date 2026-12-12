@@ -191,6 +191,7 @@
     "doomsday:news:a2c90a995328": "2026-11-22 15:27",
     "doomsday:news:a2e81bbb7012": "2026-12-04 12:27",
     "doomsday:news:a2f63150210f": "2026-12-08 08:42",
+    "doomsday:news:a335195ca83f": "2026-12-12 12:07",
     "doomsday:news:a338a7a86515": "2026-12-10 12:17",
     "doomsday:news:a51ae338c4d6": "2026-12-10 08:34",
     "doomsday:news:a57d5a167c2d": "2026-12-02 07:02",
@@ -373,8 +374,8 @@
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 2,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     }
   },
