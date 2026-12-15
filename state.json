@@ -151,6 +151,7 @@
     "doomsday:news:6d2dfb5450b8": "2026-11-25 12:52",
     "doomsday:news:6dcccdfdb02b": "2026-12-08 10:17",
     "doomsday:news:6ee18a101042": "2026-12-15 10:47",
+    "doomsday:news:6fccb7ab50b4": "2026-12-15 11:32",
     "doomsday:news:70735c0b83df": "2026-11-18 15:37",
     "doomsday:news:72558d8cd8ff": "2026-11-17 17:22",
     "doomsday:news:7452be8260f2": "2026-11-17 17:02",
@@ -424,13 +425,13 @@
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Google News / Dune: Part Three": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Reddit / r/IMAXIndia": {
@@ -439,12 +440,12 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 4,
+      "fails": 6,
       "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 4,
+      "fails": 6,
       "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     }
