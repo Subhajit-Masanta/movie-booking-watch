@@ -418,13 +418,13 @@
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Google News / Dune: Part Three": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Reddit / r/IMAXIndia": {
@@ -443,7 +443,7 @@
       "warned": false
     }
   },
-  "last_heartbeat": "2026-12-14 21",
+  "last_heartbeat": "2026-12-15 09",
   "sources": [
     "district",
     "bms",
