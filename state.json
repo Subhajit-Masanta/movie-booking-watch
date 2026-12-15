@@ -203,6 +203,7 @@
     "doomsday:news:8e6e8a45fad8": "2026-11-21 20:12",
     "doomsday:news:8e797a530c81": "2026-12-14 23:52",
     "doomsday:news:9189d60fab31": "2026-11-18 17:27",
+    "doomsday:news:92ce4bd0672f": "2026-12-15 14:32",
     "doomsday:news:931472cab3e0": "2026-12-07 12:22",
     "doomsday:news:931c8941f7ab": "2026-12-13 06:47",
     "doomsday:news:93ac6751df60": "2026-11-30 14:47",
@@ -431,13 +432,13 @@
       "warned": false
     },
     "Google News / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Google News / Dune: Part Three": {
-      "fails": 1,
-      "status": "all queries failed",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "Reddit / r/IMAXIndia": {
