@@ -224,6 +224,7 @@
     "doomsday:news:985ecdea2ad7": "2026-11-17 12:57",
     "doomsday:news:98a76c8a3519": "2026-12-14 13:42",
     "doomsday:news:995e721cefaa": "2026-12-03 16:07",
+    "doomsday:news:99a0748ad215": "2026-12-16 15:02",
     "doomsday:news:9a229549c90a": "2026-11-24 07:42",
     "doomsday:news:9aa4a9378ee9": "2026-12-07 12:07",
     "doomsday:news:9b3125d83db2": "2026-12-13 19:57",
@@ -479,7 +480,7 @@
       "warned": false
     }
   },
-  "last_heartbeat": "2026-12-16 12",
+  "last_heartbeat": "2026-12-16 15",
   "sources": [
     "district",
     "bms",
