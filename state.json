@@ -431,6 +431,7 @@
     "dune3:news:89e215989e3c": "2026-12-17 12:51",
     "dune3:news:8adcbd8991ad": "2026-10-25 10:21",
     "dune3:news:8f55513b2ba5": "2026-12-16 15:42",
+    "dune3:news:9795c826dd37": "2026-12-17 13:29",
     "dune3:news:9d67f1ef8948": "2026-12-15 18:46",
     "dune3:news:a423e46c680d": "2026-11-19 15:16",
     "dune3:news:a9ad8f13d30c": "2026-11-24 21:17",
@@ -493,13 +494,13 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 2,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 6,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     }
   },
