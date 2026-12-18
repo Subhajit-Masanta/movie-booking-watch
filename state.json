@@ -177,6 +177,7 @@
     "doomsday:news:7452be8260f2": "2026-11-17 17:02",
     "doomsday:news:74fcfd2a4511": "2026-11-16 19:41",
     "doomsday:news:755be6d4972e": "2026-12-10 15:27",
+    "doomsday:news:7790fa8a2fff": "2026-12-18 11:37",
     "doomsday:news:77a81a25ace9": "2026-12-12 15:02",
     "doomsday:news:780e448baab4": "2026-12-08 14:27",
     "doomsday:news:7962e23d5cc7": "2026-11-24 13:47",
@@ -503,7 +504,7 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 2,
+      "fails": 4,
       "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
