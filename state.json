@@ -140,6 +140,7 @@
     "doomsday:news:5531d315eab2": "2026-11-26 20:52",
     "doomsday:news:5616d4d00cf8": "2026-12-10 16:32",
     "doomsday:news:56205e1ddf23": "2026-11-17 10:42",
+    "doomsday:news:5638d7ad69d1": "2026-12-20 18:17",
     "doomsday:news:57867e45a3e8": "2026-12-07 23:57",
     "doomsday:news:582a0a0a5aa6": "2026-12-10 11:32",
     "doomsday:news:5bc5cfc3744c": "2026-12-16 09:17",
@@ -488,8 +489,8 @@
       "warned": false
     },
     "BookMyShow / Dune: Part Three": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 1,
+      "status": "unrecognised page layout",
       "warned": false
     },
     "District / Avengers: Doomsday": {
