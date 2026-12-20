@@ -515,17 +515,17 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 0,
-      "status": "ok",
+      "fails": 2,
+      "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 4,
+      "fails": 6,
       "status": "RuntimeError: HTTP 400 via own relay",
       "warned": false
     }
   },
-  "last_heartbeat": "2026-12-20 09",
+  "last_heartbeat": "2026-12-20 12",
   "sources": [
     "district",
     "bms",
