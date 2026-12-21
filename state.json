@@ -424,6 +424,7 @@
     "doomsday:news:fdeb32b777f9": "2026-12-06 06:07",
     "doomsday:news:ff388e98e3bc": "2026-11-18 13:17",
     "doomsday:reddit:7ed5063bfe8b": "2026-11-12 12:37",
+    "doomsday:youtube:2b1ee07662ad": "2026-12-21 12:02",
     "doomsday:youtube:98e6453e1aac": "2026-12-20 10:02",
     "doomsday:youtube:c9643bd69847": "2026-12-04 19:07",
     "doomsday:youtube:d4bdd8c5240d": "2026-12-19 15:12",
@@ -521,17 +522,17 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 2,
-      "status": "RuntimeError: HTTP 400 via own relay",
-      "warned": false
-    },
-    "YouTube / Warner Bros. India": {
       "fails": 0,
       "status": "ok",
       "warned": false
+    },
+    "YouTube / Warner Bros. India": {
+      "fails": 2,
+      "status": "RuntimeError: HTTP 400 via own relay",
+      "warned": false
     }
   },
-  "last_heartbeat": "2026-12-21 09",
+  "last_heartbeat": "2026-12-21 12",
   "sources": [
     "district",
     "bms",
