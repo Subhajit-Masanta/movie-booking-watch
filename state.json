@@ -491,8 +491,8 @@
   },
   "health": {
     "BookMyShow / Avengers: Doomsday": {
-      "fails": 1,
-      "status": "unrecognised page layout",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "BookMyShow / Dune: Part Three": {
@@ -526,17 +526,17 @@
       "warned": false
     },
     "YouTube / Marvel India": {
-      "fails": 2,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     },
     "YouTube / Warner Bros. India": {
-      "fails": 6,
-      "status": "RuntimeError: HTTP 400 via own relay",
+      "fails": 0,
+      "status": "ok",
       "warned": false
     }
   },
-  "last_heartbeat": "2026-12-24 09",
+  "last_heartbeat": "2026-12-24 12",
   "sources": [
     "district",
     "bms",
